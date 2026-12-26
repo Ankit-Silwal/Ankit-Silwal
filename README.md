@@ -1,35 +1,30 @@
-# AnkitSilwal/README.md
 
-### I build stuff.
+# it worked on localhost.
 
-**Backend developer: I build systems that stay stable when things get messy.**
+i build backend systems, introduce new problems, and call it distributed architecture.
 
-→ check the projects. built with real-world failure in mind.
+→ [check the projects.](https://github.com/Ankit-Silwal?tab=repositories) built with real-world failure in mind.
 
 ---
 
-### what I use
+### weapons of choice
 
-**backend**
+<img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,redis,mongodb,prisma,docker,git,linux" height="38"/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="20"/>
+Microservices · Distributed Systems · WebSockets · Queues · Workers
 
-**databases**
+### currently losing sanity over
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="20"/>
+<img src="https://skillicons.dev/icons?i=nginx,kubernetes,python,pytorch" height="38"/>
 
-**systems**
+System Design · Scaling · Deep Learning · AI
 
-WebSockets · Queues · Workers · Concurrency
+---
 
-**infrastructure**
+<p align="center">
+  <img src="https://media1.tenor.com/m/TBQdvCuFlmEAAAAd/ishowspeed-scream-funny-haha-scream.gif" width="320"/>
+</p>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="20"/>
-
-**environment**
-
-VS Code · Postman
-
-**currently learning**
-
-System design · Distributed systems · Scaling
+<p align="center">
+  <i>me when the loss increases after 1000 epochs.</i>
+</p>
