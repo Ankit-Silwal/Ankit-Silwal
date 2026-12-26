@@ -1,30 +1,36 @@
 
-# it worked on localhost.
+# hey, i'm ankit.
 
-i build backend systems, introduce new problems, and call it distributed architecture.
+building systems. breaking systems. figuring out why they broke.
 
-→ [check the projects.](https://github.com/Ankit-Silwal?tab=repositories) built with real-world failure in mind.
+→ check the repositories. built with real-world failure in mind.
 
 ---
 
-### weapons of choice
+### what i work with
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,redis,mongodb,prisma,docker,git,linux" height="38"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,redis,mongodb,prisma,docker,linux,git" />
+</p>
 
-Microservices · Distributed Systems · WebSockets · Queues · Workers
+Microservices · Distributed Systems · WebSockets · Queues · Workers · Concurrency
 
-### currently losing sanity over
+### currently figuring out
 
-<img src="https://skillicons.dev/icons?i=nginx,kubernetes,python,pytorch" height="38"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,nginx,python,pytorch" />
+</p>
 
 System Design · Scaling · Deep Learning · AI
 
+Building neural networks from scratch because apparently backend wasn't painful enough.
+
 ---
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/TBQdvCuFlmEAAAAd/ishowspeed-scream-funny-haha-scream.gif" width="320"/>
+  <img src="https://media1.tenor.com/m/TBQdvCuFlmEAAAAd/ishowspeed-scream-funny-haha-scream.gif" width="420" />
 </p>
 
 <p align="center">
-  <i>me when the loss increases after 1000 epochs.</i>
+  <i>me when it works locally but not in production.</i>
 </p>
