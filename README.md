@@ -1,36 +1,22 @@
 
-# hey, i'm ankit.
+# tech is torture.
 
-building systems. breaking systems. figuring out why they broke.
+<img src="./tyler1.gif" width="320"/>
 
-→ check the repositories. built with real-world failure in mind.
+building systems. breaking systems. repeat.
+
+→ [check the projects.](https://github.com/Ankit-Silwal?tab=repositories)
 
 ---
 
-### what i work with
+### what i use
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,redis,mongodb,prisma,docker,linux,git" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts,postgres,redis,mongodb,prisma,docker,linux,git" height="35"/>
 
-Microservices · Distributed Systems · WebSockets · Queues · Workers · Concurrency
+Microservices · Distributed Systems · WebSockets · Queues · Workers
 
-### currently figuring out
+### currently suffering through
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kubernetes,nginx,python,pytorch" />
-</p>
+<img src="https://skillicons.dev/icons?i=kubernetes,nginx,python,pytorch" height="35"/>
 
 System Design · Scaling · Deep Learning · AI
-
-Building neural networks from scratch because apparently backend wasn't painful enough.
-
----
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/TBQdvCuFlmEAAAAd/ishowspeed-scream-funny-haha-scream.gif" width="420" />
-</p>
-
-<p align="center">
-  <i>me when it works locally but not in production.</i>
-</p>
