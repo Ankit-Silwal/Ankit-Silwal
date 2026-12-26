@@ -1,8 +1,7 @@
-
 # tech is torture.
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/iEUqKFKwKpkAAAAd/tyler1-screaming.gif" width="100%"/>
+  <img src="https://i.makeagif.com/media/3-25-2026/DorOc1.gif" width="100%"/>
 </p>
 
 → [check the projects.](https://github.com/Ankit-Silwal?tab=repositories)
